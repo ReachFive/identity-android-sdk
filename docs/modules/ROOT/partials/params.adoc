@@ -209,6 +209,13 @@ The `WebAuthnLoginRequest` enum class consists into:
 |[[password, password]]password `string` | The password of the profile
 // end::password[]
 
+// tag::identifier[]
+|[[identifier, identifier]]identifier `Identifier`
+| The email address or phone number that received the code.
+
+Pass an `Email` or a `PhoneNumber`, matching the one you sent to xref:startPasswordless.adoc[`startPasswordless`].
+// end::identifier[]
+
 // tag::phonenumber[]
 |[[phoneNumber, phoneNumber]]phoneNumber `string` | The phone number of the profile.
 

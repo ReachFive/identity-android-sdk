@@ -2,6 +2,8 @@
  
 ## Unreleased
 
+### v12.0.0 (03/12/2026)
+
 ### Breaking change
 - Breaking change `verifyPasswordless` accepts `Identifier` allowing to verify a passwordless with an email
 
