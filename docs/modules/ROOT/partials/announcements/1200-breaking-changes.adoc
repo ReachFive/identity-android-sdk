@@ -1,0 +1,11 @@
+= Breaking changes for `Android SDK 12.0.0`
+
+// tag::change[]
+From {page-component-title} version `12.0.0`, xref:verifyPasswordless.adoc[`verifyPasswordless`] takes an `identifier` instead of a `phoneNumber` string.
+This lets you verify a passwordless code sent by email as well as by SMS.
+
+* To keep verifying codes sent by SMS, wrap the phone number in a `PhoneNumber`, for example `identifier = PhoneNumber("+33712345678")`.
+* To verify codes sent by email, pass an `Email`, for example `identifier = Email("john.doe@email.com")`.
+// end::change[]
+
+See xref:verifyPasswordless.adoc[] and xref:startPasswordless.adoc[] for more details.
